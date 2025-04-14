@@ -1,0 +1,12 @@
+# Arquivo JSON
+O arquivo utilizado tinha como tema principal filmes de terror, havia três propriedades para cada filme:
+1. title;
+1. description;
+1. year.
+
+title: Essa serve para o título do filme.
+description: Essa serve para descrever o filme exibido, sua sinopse.
+year: Esssa seria seu ano de lançamento apenas.
+
+## Exemplo de como ficou o arquivo
+[ronaldo]

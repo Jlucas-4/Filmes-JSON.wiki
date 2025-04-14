@@ -9,4 +9,8 @@ description: Essa serve para descrever o filme exibido, sua sinopse.
 year: Esssa seria seu ano de lançamento apenas.
 
 ## Exemplo de como ficou o arquivo
-[ronaldo]
+    {
+    "title": "O Exorcista",
+    "year": 1973,
+    "text": "Dirigido por William Friedkin, O Exorcista é um dos filmes de terror mais assustadores e aclamados de todos os tempos. A história segue uma mãe desesperada, que busca ajuda quando sua filha, Regan, começa a apresentar comportamentos bizarros e violentos após uma série de eventos inexplicáveis. Quando médicos não conseguem explicar os sintomas, um padre é chamado para realizar um exorcismo. Com uma narrativa tensa e temas profundos de fé e possessão demoníaca, o filme se destaca por suas cenas icônicas, atuações poderosas e uma atmosfera de puro terror psicológico."
+  },
